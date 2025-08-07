@@ -1,0 +1,75 @@
+body{
+    margin: 0;
+}
+header{
+    background-color: #018d7d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    position: fixed;
+    top: -8px;
+    left: 0;
+    right: 0;
+    height: 25px;
+    color: white;
+    font-size:20px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.head{
+    display: flex;
+    gap: 50px;
+}
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-around; 
+    background-color: #008374;
+    height: 700px;
+    color: white;
+}
+.butj1{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.but1,
+.but2{
+    background: none;
+    border: 2px solid  #00b39e ;
+    border-radius: 15px;
+    width: 150px;
+    height: 35px;
+    color: white;
+}
+.rasm{
+    width: 600px;
+}
+.j1{
+    padding: 30px;
+    font-size: 30px;
+}
+.j2{
+    padding: 10px;
+}
+.j3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px; 
+}
+.card{
+    background-color: #008374;
+    width: 150px;
+    height: 90px;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    border-radius: 8px;
+    font-size: 25px;
+    margin-top: -75px;
+    color: white;
+}
